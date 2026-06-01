@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="header">
+            <h1>⌨️ Typing Speed Test</h1>
+            <p class="subtitle">Test your typing speed and accuracy</p>
+        </div>
+
+        <div class="stats-bar">
+            <div class="stat">
+                <span class="stat-icon">⏱️</span>
+                <div class="stat-info">
+                    <p class="stat-label">Time Left</p>
+                    <p class="stat-value" id="timer">60s</p>
+                </div>
+            </div>
+            <div class="stat">
+                <span class="stat-icon">❌</span>
+                <div class="stat-info">
+                    <p class="stat-label">Mistakes</p>
+                    <p class="stat-value" id="mistakes">0</p>
+                </div>
+            </div>
+            <div class="stat">
+                <span class="stat-icon">⚡</span>
+                <div class="stat-info">
+                    <p class="stat-label">WPM</p>
+                    <p class="stat-value" id="wpm">0</p>
+                </div>
+            </div>
+            <div class="stat">
+                <span class="stat-icon">🎯</span>
+                <div class="stat-info">
+                    <p class="stat-label">CPM</p>
+                    <p class="stat-value" id="cpm">0</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="typing-area">
+            <input type="text" class="input-field" id="input-field" placeholder="Click here and start typing..." autocomplete="off" spellcheck="false">
+            <div class="text-display" id="text-display">
+                <p id="typing-text"></p>
+            </div>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <div class="controls">
+            <button id="restart-btn" class="btn-primary">
+                <span>🔄</span> Try Again
+            </button>
+            <button id="new-text-btn" class="btn-secondary">
+                <span>📝</span> New Text
+            </button>
+        </div>
+
+        <div class="result-popup" id="result-popup">
+            <div class="result-card">
+                <h2>🎉 Test Complete!</h2>
+                <div class="result-stats">
+                    <div class="result-stat">
+                        <span class="result-number" id="final-wpm">0</span>
+                        <span class="result-label">WPM</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-number" id="final-cpm">0</span>
+                        <span class="result-label">CPM</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-number" id="final-mistakes">0</span>
+                        <span class="result-label">Mistakes</span>
+                    </div>
+                    <div class="result-stat">
+                        <span class="result-number" id="final-accuracy">0%</span>
+                        <span class="result-label">Accuracy</span>
+                    </div>
+                </div>
+                <button id="popup-restart" class="btn-primary">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
